@@ -4,7 +4,7 @@
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
 
 
-# 👋 Hi, I'm Kyoungmin
+# 👋 Hi, I'm Kyeongmin
 
 ### 🚀 AI Developer in Progress | MLOps & Machine Learning
 
