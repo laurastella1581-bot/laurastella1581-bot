@@ -8,11 +8,11 @@
 
 ### 🚀 AI Developer in Progress | MLOps & Machine Learning
 
-Python을 기반으로 데이터 분석부터 머신러닝, 딥러닝,
+Python을 기반으로 데이터 분석부터 머신러닝, 딥러닝, OpenCV, YOLO, flask, Kafka, Rest 등
 그리고 모델 배포까지 학습하고 있습니다.
 
 현재 **MLOps 과정을 통해 AI 모델의 개발부터 배포까지**
-전체 흐름을 프로젝트 중심으로 공부하고 있습니다.
+
 
 ---
 
