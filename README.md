@@ -4,12 +4,19 @@
 
 # 👋 Hi, I'm Kyeongmin
 
-### 🚀 AI Developer in Progress | MLOps & Machine Learning
+### 🚀 AI Developer in Progress | MLOps & AI Agent
 
-Python을 기반으로 데이터 분석부터 머신러닝, 딥러닝, OpenCV, YOLO, flask, Kafka, Rest 등
-그리고 모델 배포까지 학습하고 있습니다.
+Python을 기반으로 데이터 분석, 머신러닝, 딥러닝을 학습하고 있으며,
+OpenCV와 YOLO를 활용한 컴퓨터 비전 프로젝트를 진행하고 있습니다.
 
-현재 **MLOps 과정을 통해 AI 모델의 개발부터 배포까지**
+Flask, REST API, Kafka, GitHub, AI Agent를 활용하여
+AI 모델을 실제 서비스로 연결하는 개발 역량을 키우고 있습니다.
+
+현재 **MLOps 과정을 통해 AI 모델의 개발, 학습, 검증, 배포 및 운영까지
+전체 파이프라인을 프로젝트 중심으로 학습하고 있습니다.**
+
+25년간의 교육 경험을 바탕으로 사람 중심의 교육·헬스케어 AI 서비스를
+개발하는 것이 목표입니다.
 
 
 ---
