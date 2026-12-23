@@ -93,7 +93,7 @@ Python을 기반으로 데이터 분석부터 머신러닝, 딥러닝,
 
 | 프로젝트 | 프로젝트 | 프로젝트 | 프로젝트 |
 | :--- | :--- | :--- | :--- |
-| **[GitDropAgent](https://github.com/laurastella1581-bot/GitDropAgent)** <br> Git 협업 자동화 | **[Cloud_-Agent_MLOps](https://github.com/laurastella1581-bot/Cloud_-Agent_MLOps)** <br> MLOps 구축 및 배포 | **[JobFitAgent](https://github.com/laurastella1581-bot/JobFitAgent)** <br> AI 채용 매칭 | **[NEIS_Nutrient](https://github.com/laurastella1581-bot/NEIS_Nutrient)** <br> 식판 영양소 분석 |
+| **[GitDropAgent](https://github.com/laurastella1581-bot/GitDropAgent)** <br> Git 협업 자동화 | **[DeployFlow](https://github.com/laurastella1581-bot/DeployFlow)**<br> MLOps 구축 및 배포 | **[JobFitAgent](https://github.com/laurastella1581-bot/JobFitAgent)** <br> AI 채용 매칭 | **[NEIS_Nutrient](https://github.com/laurastella1581-bot/NEIS_Nutrient)** <br> 식판 영양소 분석 |
 | **[YOLO-FireEye](https://github.com/laurastella1581-bot/YOLO-FireEye)** <br> 산불 화재 감지 | **[Vision_EcoGuard](https://github.com/laurastella1581-bot/Vision_EcoGuard)** <br> 객체 인식 | **[NewsPulse](https://github.com/laurastella1581-bot/NewsPulse)** <br> 뉴스 유사도 분석 | **[NLP_SentiNews](https://github.com/laurastella1581-bot/NLP_SentiNews)** <br> 뉴스 감성 분석 |
 | **[EducationPlatform](https://github.com/laurastella1581-bot/EducationPlatform)** <br> 교육 콘텐츠 플랫폼 | **[GitDropPractice](https://github.com/laurastella1581-bot/GitDropPractice)** <br> Git 협업 실습 | **[Eduboard](https://github.com/laurastella1581-bot/Eduboard)** <br> 교육 자료 | **[Education](https://github.com/laurastella1581-bot/Education)** <br> 교육 프로젝트 |
 | **[Platform](https://github.com/laurastella1581-bot/Platform)** <br> 플랫폼 개발 | **[DATAS](https://github.com/laurastella1581-bot/DATAS)** <br> 데이터 학습 | | |
